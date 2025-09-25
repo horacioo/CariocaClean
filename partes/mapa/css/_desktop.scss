@@ -1,0 +1,47 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #endereco {
+        position: absolute;
+        top: vw.vw(1058.08);
+        left: vw.vw(586.37);
+        width: vw.vw(413.63);
+        height: vw.vw(238.96);
+        border: 1px solid cores.$cor1;
+        display: block;
+        h2 {
+            position: absolute;
+            top: vw.vw(67.61);
+            left: vw.vw(52.19);
+            padding: 0;
+            font-size: vw.vw(22.51);
+            color: cores.$cor1;
+            font-family: "open3";
+            text-shadow: hwb(0 64% 36% / 0.58) vw.vw(2.61) vw.vw(2.61);
+            line-height: 135%;
+        }
+
+        #textos {
+            position: absolute;
+            top: vw.vw(118.68);
+            right: vw.vw(54.01);
+            width: vw.vw(312.21);
+            height: vw.vw(61.01);
+            p {
+                font-family: "font1";
+                font-size: vw.vw(8.86);
+                line-height: 100%;
+                color: cores.$cor1;
+                margin-bottom: vw.vw(12.5);
+                max-width: vw.vw(232);
+            }
+        }
+    }
+}

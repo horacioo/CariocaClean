@@ -1,0 +1,103 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+@use "../../../css/mixins/efeitos/rollover";
+
+
+.LinksCq {
+    container-type: inline-size;
+    container-name: pedaco;
+    padding: 1rem;
+    box-sizing: border-box;
+    max-width: 1900px;
+
+    #conteudo {
+        width: 100%;
+    } 
+
+    // A Container Query precisa estar aqui dentro
+
+    /**************************************************/
+    @container pedaco (min-width: 401px) {
+        #conteudo {
+            a {
+                background-color: cores.$cor2;
+                padding-left:vw.vw(14.24);
+                padding-right:vw.vw(14.24);
+                padding-top:vw.vw(6.85);
+                padding-bottom:vw.vw(6.85);
+                font-size: vw.vw(8.96);
+                font-family: 'open2';
+                border-radius: vw.vw(18.45);
+            }
+            h2{
+                font-size: vw.vw(22.67);
+                text-shadow: vw.vw(2.64) vw.vw(2.64) rgba(0, 0, 0, 0.261);
+            }
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap:vw.vw(24.26);
+
+            ul {
+                display: flex;
+                flex-direction: row;
+                width: auto;
+                gap: 3vw;
+                width: fit-content;
+                li {
+                    
+                    img {
+                        height: 6vw;
+                        width: auto;
+                    }
+                }
+            }
+        }
+    }
+    /**************************************************/
+
+     /**************************************************/
+    @container pedaco (min-width: 10px) and (max-width:400) {
+        #conteudo {
+            a {
+                background-color: cores.$cor2;
+                padding-left:vw.vw(14.24);
+                padding-right:vw.vw(14.24);
+                padding-top:vw.vw(6.85);
+                padding-bottom:vw.vw(6.85);
+                font-family: 'open2';
+                border-radius: vw.vw(18.45);
+            }
+            h2{
+               
+                text-shadow: vw.vw(2.64) vw.vw(2.64) rgba(0, 0, 0, 0.261);
+            }
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap:vw.vw(24.26);
+
+            ul {
+                display: flex;
+                flex-direction: row;
+                width: auto;
+                gap: 7vw;
+                width: fit-content;
+                li {
+                    
+                    img {
+                        height: 12vw;
+                        width: auto;
+                    }
+                }
+            }
+        }
+    }
+    /**************************************************/
+}

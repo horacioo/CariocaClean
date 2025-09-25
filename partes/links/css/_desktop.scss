@@ -1,0 +1,139 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+@use "../../../css/mixins/efeitos/rollover";
+
+@include breakpoints.respond-to(bigger) {
+    main {
+        margin-top: vw.vw(5.21);
+        width: 100%;
+        height: vw.vw(238.96);
+        $px: vw.vw(0.52);
+        border-bottom: $px solid #0053a3;
+        position: relative;
+
+        header {
+            position: absolute;
+            top: vw.vw(25.33);
+            left: vw.vw(424.96);
+            width: vw.vw(150.08);
+            height: vw.vw(46.9);
+            h2 {
+                position: absolute;
+                top: vw.vw(8.34);
+                left: vw.vw(7.95);
+                font-size: vw.vw(22.41);
+                font-family: "open3";
+                color: cores.$cor1;
+                $ts: vw.vw(2.62);
+                text-shadow: $ts $ts hsla(0, 0%, 64%, 0.589);
+            }
+        }
+
+        a {
+            position: absolute;
+            background-color: cores.$cor2;
+            top: vw.vw(188.08);
+            left: vw.vw(433.93);
+            color: cores.$cor1;
+            border-radius: vw.vw(18.25);
+            padding-left: vw.vw(14.07);
+            padding-right: vw.vw(14.07);
+            padding-top: vw.vw(6.77);
+            padding-bottom: vw.vw(6.77);
+            font-size: vw.vw(8.86);
+            font-family: "open3";
+            font-weight: normal;
+        }
+
+        ul {
+            position: absolute;
+            display: block;
+            left: vw.vw(77.01);
+            top: vw.vw(96.2);
+            width: vw.vw(845.98);
+            padding: 0;
+            margin: 0;
+            display: block;
+            height: vw.vw(67.92);
+
+            li {
+                width: vw.vw(110.58);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: vw.vw(67.92);
+                img {
+                    height: vw.vw(56.92);
+                    width: auto;
+                    //border: 1px solid rgb(0, 117, 143);
+                    transform: scale(1.01);
+                    &:hover{
+                        animation: hoverElement 300ms forwards;
+                    }
+                }
+            }
+
+            li:nth-child(1) {
+                position: absolute;
+                img {
+                    width: vw.vw(43.24);
+                    height: vw.vw(56.92);
+                }
+            }
+
+            li:nth-child(2) {
+                position: absolute;
+                left: vw.vw(147.08);
+                img {
+                    width: vw.vw(75);
+                    height: vw.vw(67.92);
+                }
+            }
+
+            li:nth-child(3) {
+                position: absolute;
+                left: vw.vw(294.16);
+                img {
+                    width: vw.vw(65);
+                    height: vw.vw(67.92);
+                }
+            }
+
+            li:nth-child(4) {
+                position: absolute;
+                left: vw.vw(441.24);
+                img {
+                    width: vw.vw(53);
+                    height: vw.vw(67.92);
+                }
+            }
+
+            li:nth-child(5) {
+                position: absolute;
+                left: vw.vw(588.32);
+                img {
+                    width: vw.vw(47);
+                    height: vw.vw(67.92);
+                }
+            }
+
+            li:nth-child(6) {
+                position: absolute;
+                left: vw.vw(735.4);
+                img {
+                    width: vw.vw(83);
+                    height: vw.vw(67.92);
+                }
+            }
+        }
+    }
+}
+
+
+

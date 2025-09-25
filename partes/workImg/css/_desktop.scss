@@ -1,0 +1,28 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #workWithUsImg{
+        background-color: red;
+        border: 1px solid red;
+        position: absolute;
+        top: vw.vw(1302.26);
+        left: vw.vw(0);
+        width: vw.vw(329.86);
+        height: vw.vw(320.35);
+        border: 1px solid cores.$cor1;
+        img{
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: auto;
+        }
+    }
+}

@@ -1,0 +1,70 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia" as t;
+@use "../../../css/util/_vw.scss";
+@use "../../../css/util/padding_Generico" as p;
+
+@include breakpoints.respond-to(mobile) {
+    #reviews {
+        /**********************************************/
+        height: auto;
+        overflow: auto;
+        position: relative;
+        background-size: cover;
+        background-position-y: 50%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 5vw;
+        padding: 5vw;
+        justify-content: space-evenly;
+        font-family: "open1";
+        padding-bottom: 13vw;
+        align-items: center;
+        @include t.tamanhoFontes();
+        //text-align: center;
+        color: cores.$cor1;
+
+        p {
+            text-align: justify;
+        }
+        /**********************************************/
+        height: auto;
+        overflow: auto;
+        background-color: cores.$cor2;
+        align-items: unset;
+
+        h2,
+        h3,
+        h4 {
+            @include t.titulos();
+            color: cores.$cor1;
+        }
+
+        #arrow1,
+        #arrow2 {
+            display: none;
+        }
+
+        #carrousselReviews {
+            li {
+                background-color: white;
+                color: cores.$cor1;
+                border: 1px solid rgba(0, 0, 0, 0.355);
+                padding: 4vw;
+                @include t.tamanhoFontes();
+                border-radius: 2vw;
+                img{
+                    margin-top:5vw ;
+                    margin-bottom:5vw ;
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+}

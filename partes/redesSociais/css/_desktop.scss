@@ -1,0 +1,29 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #redesSociais {
+        z-index: 300;
+        position: absolute;
+        left: vw.vw(804.88);
+        top: vw.vw(20.84);
+
+        ul {
+            display: flex;
+            flex-direction: row; 
+            li {
+                margin-right: vw.vw(13.52);
+                img{
+                    width: vw.vw(16.15);
+                    height: vw.vw(16.15); 
+                }
+            }
+        }
+    }
+}

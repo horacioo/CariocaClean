@@ -1,0 +1,46 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia" as t;
+@use "../../../css/util/_vw.scss";
+@use "../../../css/util/padding_Generico" as p;
+
+@include breakpoints.respond-to(mobile) {
+    #pricing{
+        height: auto;
+        overflow: auto;
+        @include p.display();
+
+        h2,
+        h3,
+        h4 {
+            @include t.titulos();
+        }
+
+
+        a {
+            @include btn.botao() {
+                background-color: cores.$cor2;
+                color: cores.$cor1;
+            }
+        }
+
+        #ResidencialCleaning, #RentalTurnOver, #CommercialCleaning, #ContrutionCleaning{
+            border: 1px solid cores.$cor1;
+            border-radius: 5vw;
+            width: 100%;
+            display: block;
+            position: relative;
+            padding: 5vw;
+            a{
+              width: 100%;
+              max-width: 100%;
+              display: block;
+            }
+        }
+        border-bottom: 1px solid cores.$cor1;
+    }
+}

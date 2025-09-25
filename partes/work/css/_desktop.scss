@@ -1,0 +1,84 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #workWithUs {
+        position: absolute;
+        top: vw.vw(1302.26);
+        left: vw.vw(335.07);
+        width: vw.vw(497.4);
+        height: vw.vw(320.35);
+        //border: 1px solid cores.$cor1;
+
+        a{
+            position: absolute;
+            top:vw.vw(223.93);
+            left:vw.vw(211.13);
+            width: vw.vw(75.14);
+            padding-left: vw.vw(14.07);
+            padding-right: vw.vw(14.07);
+            padding-top: vw.vw(6.77);
+            padding-bottom: vw.vw(6.77);
+            font-family: 'open3';
+            font-size: vw.vw(8.86);
+            color: cores.$cor1;
+            background-color: cores.$cor2;
+            border-radius: vw.vw(18.24);
+        }
+
+        h2 {
+            position: absolute;
+            top: vw.vw(77.66);
+            left: vw.vw(34.39);
+            font-family: "open3";
+            color: cores.$cor1;
+            font-size: vw.vw(22.41);
+            text-shadow: hwb(0 64% 36% / 0.58) vw.vw(2.61) vw.vw(2.61);
+        }
+
+        [itemprop="description"] {
+            position: absolute;
+            top: vw.vw(126.12);
+            left: vw.vw(22.4);
+            width: vw.vw(281.33);
+            font-size: vw.vw(8.86);
+            line-height: 143%;
+            font-family: "open1";
+            color: cores.$cor1;
+        }
+
+
+
+      h3 {
+            position: absolute;
+            top: vw.vw(162.57);
+            left: vw.vw(22.4);
+            font-size: vw.vw(8.86);
+            line-height: 143%;
+            font-family: "open2";
+            color: cores.$cor1;
+        }
+
+
+        [itemprop="responsibilities"] {
+            position: absolute;
+            top: vw.vw(188.68);
+            left: vw.vw(22.4);
+            width: vw.vw(452);
+            font-size: vw.vw(8.86);
+            line-height: 143%;
+            font-family: "open1";
+            color: cores.$cor1;
+            text-align: left;
+        }
+
+
+
+    }
+}

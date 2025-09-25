@@ -1,0 +1,220 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+@use "../../../css/mixins/efeitos/rollover";
+
+@include breakpoints.respond-to(bigger) {
+    #pricing {
+        position: absolute;
+        top: vw.vw(651.13);
+        left: 0;
+        width: vw.vw(497.4);
+        height: vw.vw(401.75);
+        ///border: 1px solid red;
+
+        h2 {
+            position: absolute;
+            top: vw.vw(23.97);
+            left: vw.vw(82.96);
+            font-family: "open3";
+            $csse: vw.vw(2.61);
+            ///text-shadow: $csse $csse
+            text-shadow: hwb(0 64% 36% / 0.58) vw.vw(2.61) vw.vw(2.61);
+            color: cores.$cor1;
+            font-size: vw.vw(22.41);
+        }
+
+        #texto {
+            position: absolute;
+            top: vw.vw(80.24);
+            left: vw.vw(77.1);
+            font-family: "open1";
+            font-size: vw.vw(8.86);
+            width: vw.vw(411.53);
+            line-height: auto;
+            color: cores.$cor1;
+            text-align: left;
+        }
+
+        #ResidencialCleaning {
+            position: absolute;
+            top: vw.vw(136.04);
+            left: vw.vw(77.1);
+            background-color: white;
+            /*********************************/
+            width: vw.vw(161.69);
+            height: vw.vw(89.87);
+            border: solid cores.$cor1 vw.vw(0.51);
+            //$djs:vw.vw();
+            box-shadow: cores.$cor1 vw.vw(5.97) vw.vw(5.97);
+            border-radius: vw.vw(7.3);
+            h3 {
+                position: absolute;
+                top: vw.vw(14.89);
+                left: vw.vw(17.02);
+                width: vw.vw(127.65);
+                font-size: vw.vw(10.42);
+                font-family: "open3";
+                line-height: 123%;
+                color: cores.$cor1;
+                text-align: center;
+            }
+            a {
+                position: absolute;
+                top: vw.vw(51.25);
+                left: vw.vw(18.63);
+                width: vw.vw(124.42);
+                background-color: cores.$cor2;
+                padding-left: vw.vw(13.21);
+                padding-right: vw.vw(13.21);
+                padding-top: vw.vw(6.36);
+                padding-bottom: vw.vw(6.36);
+                color: cores.$cor1;
+                font-family: "open3";
+                border-radius: vw.vw(17.13);
+                font-size: vw.vw(8.32);
+            }
+            &:hover {
+                animation: hoverElement 300ms forwards;
+            }
+        }
+
+        #RentalTurnOver {
+            position: absolute;
+            top: vw.vw(136.04);
+            left: vw.vw(267.97);
+            background-color: white;
+            /*********************************/
+            width: vw.vw(161.69);
+            height: vw.vw(89.87);
+            border: solid cores.$cor1 vw.vw(0.51);
+            //$djs:vw.vw();
+            box-shadow: cores.$cor1 vw.vw(5.97) vw.vw(5.97);
+            border-radius: vw.vw(7.3);
+            h3 {
+                position: absolute;
+                top: vw.vw(14.89);
+                left: vw.vw(17.02);
+                width: vw.vw(127.65);
+                font-size: vw.vw(10.42);
+                font-family: "open3";
+                line-height: 123%;
+                color: cores.$cor1;
+                text-align: center;
+            }
+            a {
+                position: absolute;
+                top: vw.vw(51.25);
+                left: vw.vw(18.63);
+                width: vw.vw(124.42);
+                background-color: cores.$cor2;
+                padding-left: vw.vw(13.21);
+                padding-right: vw.vw(13.21);
+                padding-top: vw.vw(6.36);
+                padding-bottom: vw.vw(6.36);
+                color: cores.$cor1;
+                font-family: "open3";
+                border-radius: vw.vw(17.13);
+                font-size: vw.vw(8.32);
+            }
+            &:hover {
+                animation: hoverElement 300ms forwards;
+            }
+        }
+
+        /****************************************************************/
+        #CommercialCleaning {
+            position: absolute;
+            top: vw.vw(254.29);
+            left: vw.vw(77.1);
+            background-color: white;
+            /*********************************/
+            width: vw.vw(161.69);
+            height: vw.vw(89.87);
+            border: solid cores.$cor1 vw.vw(0.51);
+            //$djs:vw.vw();
+            box-shadow: cores.$cor1 vw.vw(5.97) vw.vw(5.97);
+            border-radius: vw.vw(7.3);
+            h3 {
+                position: absolute;
+                top: vw.vw(14.89);
+                left: vw.vw(17.02);
+                width: vw.vw(127.65);
+                font-size: vw.vw(10.42);
+                font-family: "open3";
+                line-height: 123%;
+                color: cores.$cor1;
+                text-align: center;
+            }
+            a {
+                position: absolute;
+                top: vw.vw(51.25);
+                left: vw.vw(18.63);
+                width: vw.vw(124.42);
+                background-color: cores.$cor2;
+                padding-left: vw.vw(13.21);
+                padding-right: vw.vw(13.21);
+                padding-top: vw.vw(6.36);
+                padding-bottom: vw.vw(6.36);
+                color: cores.$cor1;
+                font-family: "open3";
+                border-radius: vw.vw(17.13);
+                font-size: vw.vw(8.32);
+            }
+            &:hover {
+                animation: hoverElement 300ms forwards;
+            }
+        }
+        /****************************************************************/
+
+        /****************************************************************/
+        #ContrutionCleaning {
+            position: absolute;
+            top: vw.vw(254.29);
+            left: vw.vw(276.97);
+            background-color: white;
+            /*********************************/
+            width: vw.vw(161.69);
+            height: vw.vw(89.87);
+            border: solid cores.$cor1 vw.vw(0.51);
+            //$djs:vw.vw();
+            box-shadow: cores.$cor1 vw.vw(5.97) vw.vw(5.97);
+            border-radius: vw.vw(7.3);
+            h3 {
+                position: absolute;
+                top: vw.vw(14.89);
+                left: vw.vw(17.02);
+                width: vw.vw(127.65);
+                font-size: vw.vw(10.42);
+                font-family: "open3";
+                line-height: 123%;
+                color: cores.$cor1;
+                text-align: center;
+            }
+            a {
+                position: absolute;
+                top: vw.vw(51.25);
+                left: vw.vw(18.63);
+                width: vw.vw(124.42);
+                background-color: cores.$cor2;
+                padding-left: vw.vw(13.21);
+                padding-right: vw.vw(13.21);
+                padding-top: vw.vw(6.36);
+                padding-bottom: vw.vw(6.36);
+                color: cores.$cor1;
+                font-family: "open3";
+                border-radius: vw.vw(17.13);
+                font-size: vw.vw(8.32);
+            }
+            &:hover {
+                animation: hoverElement 300ms forwards;
+            }
+        }
+        /****************************************************************/
+    }
+}

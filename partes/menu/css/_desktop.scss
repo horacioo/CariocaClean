@@ -1,0 +1,36 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #hamburguer{
+        display: none;
+    }
+    #menu {
+        z-index: 30000;
+        position: absolute;
+        left: vw.vw(8.51);
+        top: vw.vw(22.48);
+        ul {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            padding-left: vw.vw(18.73);
+            padding-top: vw.vw(1.1);
+            padding-bottom: vw.vw(1.1);
+            li {
+                margin-right: vw.vw(17.63);
+                a {
+                    font-size: vw.vw(8.08);
+                    font-family: 'font4';
+                    color: white;
+                }
+            }
+        }
+    }
+}

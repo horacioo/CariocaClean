@@ -1,0 +1,189 @@
+@use "sass:math";
+@use "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@mixin conteudo() {
+    font-family: "open1";
+    line-height: 165%;
+    color: cores.$cor1;
+    font-size: vw.vw(8.86);
+    border: vw.vw(0.2) solid grey;
+    position: relative;
+    overflow: auto;
+    height: auto;
+    padding-top: vw.vw(20);
+    padding-bottom: vw.vw(20);
+    padding-left: vw.vw(20);
+    padding-right: vw.vw(20);
+    a,
+    b,
+    strong {
+        color: darken(adjust-hue(cores.$cor1, -20), 10);
+        font-family: "open2";
+    }
+    @content;
+}
+
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+@mixin picture() {
+    picture {
+        display: block;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+        border-radius: vw.vw(3);
+        img {
+            height: 100%;
+            object-fit: cover;
+            width: 100%;
+            position: absolute;
+            left: 50%;
+            top: 0%;
+            transform: translatex(-50%);
+        }
+    }
+}
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+
+@include breakpoints.respond-to(bigger) {
+    body {
+        /***********************************************/
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        ///grid-template-rows: auto;
+        grid-auto-rows: auto;
+        grid-template-areas:
+            "thu  thu  thu  thu  thu  thu  thu  thu  thu  thu"
+            "lat1 lat1 main main main main main main main main"
+            "serv serv serv serv serv serv serv serv fRet fRet"
+            "pic2 pic2 comp1 comp1 comp1 comp1 comp1 comp1 fRet fRet"
+            "pic2 pic2 form  form  form  form  form  form  form  form"
+            "map  map  map  map  map  map  map  map  map  map"
+            "foot foot foot foot foot foot foot foot foot foot";
+        gap: vw.vw(4);
+        align-items: stretch;
+        justify-items: stretch;
+        /***********************************************/
+        .thumb {
+            grid-area: thu;
+            height: vw.vw(370.65);
+            width: 100%;
+        }
+        #lateral1 {
+            grid-area: lat1;
+            height: vw.vw(320.9);
+            width: vw.vw(261.04);
+            height: 100%;
+            @include picture();
+        }
+        /**************************************************************/
+        /**************************************************************/
+        /**************************************************************/
+        #content {
+            grid-area: main;
+            overflow: visible;
+            padding-left: vw.vw(26.33);
+            padding-right: vw.vw(26.33);
+            @include conteudo();
+            h1 {
+                margin-top: vw.vw(20.33);
+            }
+            ///#content {
+            [itemprop="articleBody"] {
+                margin-top: vw.vw(40.51);
+                //}
+            }
+        }
+        /**************************************************************/
+        /**************************************************************/
+        /**************************************************************/
+
+        #servicos {
+            grid-area: serv;
+            height: vw.vw(275.06);
+            @include conteudo();
+        }
+
+        #fotoSalaRetrato {
+            grid-area: fRet;
+            @include picture();
+        }
+
+        #pic2 {
+            grid-area: pic2;
+            @include picture();
+        }
+        #complementoCariocaClean {
+            grid-area: comp1;
+            height: vw.vw(275.06);
+            @include conteudo();
+        }
+
+        #form {
+            grid-area: form;
+            @include conteudo();
+            height: vw.vw(275.06);
+            background-color: #dbe1e6;
+            color: cores.$cor1;
+            color: cores.$cor1;
+            width: vw.vw(783.12);
+            #form{
+                position: absolute;
+                top:vw.vw(22.08);
+                left: vw.vw(446.15);
+                width: vw.vw(260);
+                height: vw.vw(230.9);
+                background-color: white;
+                box-shadow: vw.vw(6.33) vw.vw(6.33) rgba(0, 0, 0, 0.288);
+                border-radius: vw.vw(5.8);
+            }
+            h2 {
+                position: absolute;
+                font-family: "open2";
+                text-transform: uppercase;
+                font-size: vw.vw(14.77);
+                line-height: 159%;
+                width: vw.vw(414.51);
+                top:vw.vw(83.89);
+            }
+            p {
+                position: absolute;
+                top:vw.vw(135.17);
+                font-size: vw.vw(8.99);
+                line-height: 159%;
+                width: vw.vw(414.51);
+            }
+        }
+        #map {
+            grid-area: map;
+            @include conteudo();
+            height:vw.vw(229.22);
+            #AddresMap{}
+            #text{
+                position: absolute;
+                left: vw.vw(597.89);
+                border: 1px solid red;
+            }
+        }
+
+        footer {
+            grid-area: foot;
+        }
+    }
+}

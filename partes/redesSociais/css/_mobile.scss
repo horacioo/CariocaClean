@@ -1,0 +1,36 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(mobile) {
+        #redesSociais {
+                height: 12vw;
+                width: 100vw;
+                position: fixed;
+                left: 0;
+                bottom: 0;
+                z-index: 800;
+      
+                ul {
+                        background-color: cores.$cor1;
+                        padding-top: 3vw;
+                        padding-bottom: 3vw;
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-evenly;
+                        li{
+                                background-color:cores.$cor1;
+                                img{
+                                        width: 7vw;
+                                        height: auto;
+                                }
+                        }
+                       
+                }
+        }
+}

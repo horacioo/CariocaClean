@@ -1,0 +1,70 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #whyChoose {
+        position: absolute;
+        top: vw.vw(651.13);
+        left: vw.vw(502.6);
+        width: vw.vw(413.63);
+        height: vw.vw(401.75);
+        ///border: 1px solid red;
+        h2 {
+            position: absolute;
+            top: vw.vw(23.97);
+            left: vw.vw(49.42);
+            font-size: vw.vw(22.41);
+            font-family: "open3";
+            line-height: auto;
+            color: cores.$cor1;
+            text-shadow: hwb(0 64% 36% / 0.58) vw.vw(2.61) vw.vw(2.61) ;
+        }
+
+        p{
+            position: absolute;
+            left: vw.vw(35.95);
+            top:vw.vw(75.76);
+            color: cores.$cor1;
+            font-family: "open1";
+            width: vw.vw(357.39);
+            font-size: vw.vw(8.86);
+            strong{
+                font-family: "font2";
+                font-weight: bolder;
+            }
+        }
+
+        ul{
+            margin: 0;
+            padding: 0;
+            position: absolute;
+            top: vw.vw(148.58);
+            left: vw.vw(35.95);
+            font-family: 'font1';
+            color: cores.$cor1;
+            font-size: vw.vw(8.86);
+            width: vw.vw(238);
+            li{
+                ///border: 1px  solid red;
+                display: flex;
+                flex-direction: row;
+                font-size: vw.vw(7.86);
+                gap: vw.vw(1.71);
+                margin-bottom: vw.vw(10.81);
+                font-family: "open1";
+                font-weight: 100!important;
+                img{
+                    width: vw.vw(15.54);
+                    height: vw.vw(15.54);
+                }
+            }
+        }
+
+    }
+}

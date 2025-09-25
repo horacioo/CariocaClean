@@ -1,0 +1,28 @@
+///@use "../../../css/mixins/tipografia" as t;
+@use "./../mixins/tipografia" as t;
+
+@mixin display {
+    @media screen and (max-width: 767px) {
+        height: auto;
+        overflow: auto;
+        position: relative;
+        background-size: cover;
+        background-position-y: 50%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 5vw;
+        padding: 5vw;
+        justify-content: space-evenly;
+        font-family: "open1";
+        padding-bottom: 13vw;
+        align-items: center;
+        @include t.tamanhoFontes();
+        text-align: center;
+        
+        p {
+            text-align: justify;
+        }
+        @content;
+    }
+}

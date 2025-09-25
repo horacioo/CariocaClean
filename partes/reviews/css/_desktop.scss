@@ -1,0 +1,80 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@include breakpoints.respond-to(bigger) {
+    #reviews {
+        position: absolute;
+        top: vw.vw(1627.82);
+        left: vw.vw(0);
+        width: vw.vw(1000);
+        height: vw.vw(238.96);
+        background-color: cores.$cor2;
+        overflow: hidden;
+
+        #arrow1,#arrow2{
+            position: absolute;
+            top: vw.vw(118.31);
+            height: vw.vw(53.66);
+            width: vw.vw(11.98);
+        }
+        #arrow1{ left: vw.vw(48.08);}
+        #arrow2{ left: vw.vw(939.94);} 
+        
+
+        h2{
+            position: absolute;
+            top: vw.vw(22.28);
+            left: vw.vw(432.5);
+            color: cores.$cor1;
+            font-size: vw.vw(22.4);
+            font-family: 'open3';
+        }
+
+        ul{
+            position: absolute;
+            top:vw.vw(73.6);
+            left:vw.vw(68.39);
+            width: vw.vw(863.21); 
+            display: flex;
+            flex-direction: row;
+            gap:vw.vw(8.34);
+            height: vw.vw(200);
+            li{
+                background-color: white;
+                width: vw.vw(209.55);
+                height: vw.vw(143.08);
+                text-align: justify;
+                padding-left: vw.vw(7.82);
+                padding-right: vw.vw(7.82);
+                padding-top: vw.vw(14.6);
+                padding-bottom: vw.vw(7.82);
+                font-family: "open4";
+                line-height: 146%;
+                font-size: vw.vw(8.26);
+                border-radius: vw.vw(3.13);
+                position: relative;
+                box-shadow: vw.vw(2.25) vw.vw(2.25) rgba(0, 0, 0, 0.45);
+               margin-right:vw.vw(8.34);
+
+                div{
+                    position: absolute;
+                    overflow: visible;
+                     left: vw.vw(67.95) ;
+                        top:vw.vw(122.18);
+                    img{ 
+                        width: vw.vw(73.66);
+                        position: absolute;
+                       
+                 
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,48 @@
+@use "sass:math";
+@forward "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia" as t;
+@use "../../../css/util/_vw.scss";
+@use "../../../css/util/padding_Generico" as p;
+
+@include breakpoints.respond-to(mobile) {
+    main {
+        height: auto;
+        overflow: auto;
+        @include p.display();
+
+        h2,
+        h3,
+        h4 {
+            @include t.titulos();
+        }
+
+        ul {
+            padding: 2vw;
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+            color: cores.$cor1;
+            li {
+                img {
+                    margin: 1vw;
+                    width: 25vw;
+                    height: 25vw;
+                }
+            }
+        }
+
+        a {
+            @include btn.botao(cores.$cor2) {
+                color: cores.$cor1;
+            }
+        }
+        border-bottom: 1px solid cores.$cor1;
+    }
+}
