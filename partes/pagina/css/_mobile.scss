@@ -1,0 +1,215 @@
+@use "sass:math";
+@use "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia";
+@use "../../../css/util/_vw.scss";
+
+@mixin conteudoMobile() {
+    @include tipografia.tamanhoFontes();
+    font-family: "open1";
+    color: cores.$cor1;
+    box-sizing: border-box;
+    display: block;
+    a {
+        color: cores.$cor1;
+        font-weight: bolder;
+    }
+    padding: 5vw;
+    text-align: justify;
+
+    @content;
+}
+
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+@mixin pictureMobile() {
+    picture {
+        display: block;
+        width: 100%;
+        position: relative;
+        height: 100%;
+        width: 100%;
+        img {
+            //position: absolute;
+            //left: 50%;
+            //top: 50%;
+            //transform: translate(-50%, -50%);
+            height: 100%;
+            width: auto;
+        }
+    }
+}
+
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+
+@include breakpoints.respond-to(mobile) {
+    picture {
+        img {
+            max-width: 99.8%;
+        }
+    }
+
+    body {
+        * {
+            max-width: 99.5vw;
+        }
+        /***********************************************/
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        ///grid-template-rows: auto;
+        grid-auto-rows: auto;
+        grid-template-areas:
+            "thu  thu  thu"
+            "main main main"
+            "lat1 lat1 lat1"
+            "serv serv serv"
+            "fRet fRet fRet"
+            "comp1 comp1 comp1"
+            "pic2 pic2 pic2"
+            "form form form"
+            "map  map  map"
+            "foot foot foot";
+        gap: vw.vw(4);
+        align-items: stretch;
+        justify-items: stretch;
+        /***********************************************/
+        #sombra {
+            width: 100vw;
+            height: vw.vw(100);
+            background: linear-gradient(cores.$cor1, rgba(255, 255, 0, 0));
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+        /***********************************************/
+        .thumb {
+            grid-area: thu;
+            overflow: hidden;
+            @include pictureMobile();
+        }
+        #lateral1 {
+            grid-area: lat1;
+            @include pictureMobile();
+        }
+        /**************************************************************/
+        /**************************************************************/
+        /**************************************************************/
+        #content {
+            grid-area: main;
+            @include conteudoMobile() {
+                padding: 2vw;
+            }
+        }
+        /**************************************************************/
+        /**************************************************************/
+        /**************************************************************/
+
+        #servicos {
+            grid-area: serv;
+            @include conteudoMobile();
+            h2 {
+                text-align: center;
+            }
+            ul {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+                padding: 4vw;
+                li {
+                    width: 35vw;
+                    margin: 2vw;
+                    display: flex;
+                    justify-content: center;
+                    img {
+                        height: 100%;
+                        width: auto;
+                    }
+                }
+            }
+            [itemprop="potentialAction"] {
+                display: inline-block;
+                background-color: cores.$cor2;
+                padding: 5vw;
+                width: 90vw;
+                text-align: center;
+                font-weight: bolder;
+                border-radius: 3vw;
+            }
+        }
+
+        #fotoSalaRetrato {
+            grid-area: fRet;
+            @include pictureMobile();
+        }
+
+        #pic2 {
+            @include pictureMobile();
+            grid-area: pic2;
+        }
+        #complementoCariocaClean {
+            grid-area: comp1;
+            @include conteudoMobile();
+        }
+
+        #form {
+            grid-area: form;
+            @include conteudoMobile();
+            /*************************************************************/
+            form {
+                p {
+                    label {
+                        span {
+                            max-width: 99%;
+                            input {
+                                max-width: 98%;
+                                border: 1px solid cores.$cor1;
+                                height: 12vw;
+                                border-radius: 2vw;
+                                padding-left: 2vw;
+                            }
+                        }
+                    }
+                    .wpcf7-submit {
+                        margin-top: 10vw;
+                        border: 1px solid cores.$cor1;
+                        background-color: cores.$cor1;
+                        color: white;
+                        padding: 5vw;
+                        width: 100%;
+                        border-radius: 3vw;
+                    }
+                }
+            }
+
+            /*************************************************************/
+        }
+
+        #map {
+            grid-area: map;
+            @include conteudoMobile();
+            iframe{
+                width: 100%;
+            }
+        }
+
+        footer {
+            grid-area: foot;
+            background-color: cores.$cor1;
+            height: 30vh;
+        }
+    }
+}

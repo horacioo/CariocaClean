@@ -13,10 +13,10 @@
         </li>
 
         <li itemscope itemtype="https://schema.org/Service">
-            <img width="50" height="50"
+            <a class="linkIcon" href="https://cariocacleanrentals.com/short-term-rental-turnovers/"><img width="50" height="50"
                 src="<?php echo tema ?>/partes/links/imagens/Turnover.svg"
                 alt="Turnover Services"
-                itemprop="image">
+                itemprop="image"></a>
             <meta itemprop="name" content="Turnover Services">
         </li>
 

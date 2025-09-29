@@ -16,14 +16,32 @@
 
         ul {
             display: flex;
-            flex-direction: row; 
+            flex-direction: row;
             li {
                 margin-right: vw.vw(13.52);
-                img{
-                    width: vw.vw(16.15);
-                    height: vw.vw(16.15); 
+                a {
+                    img {
+                        width: vw.vw(16.15);
+                        height: vw.vw(16.15);
+
+                        &:hover {
+                            animation: hoverInfo 200ms forwards;
+                        }
+                    }
                 }
             }
         }
+    }
+}
+
+@keyframes hoverInfo { 
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(5) ;
+    }
+    100% {
+        transform: scale(1.4);
     }
 }

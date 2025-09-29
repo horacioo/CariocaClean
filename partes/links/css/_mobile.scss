@@ -38,6 +38,10 @@
             }
         }
 
+        .linkIcon {
+            all: unset;
+        }
+
         a {
             @include btn.botao(cores.$cor2) {
                 color: cores.$cor1;

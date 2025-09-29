@@ -46,7 +46,9 @@ $addr = get_template_directory();
 
 $addr = str_replace("\\", "/", $addr);
 
-require_once "" . $addr . "/funcoes/reduzir.php"; //include_once "". $addr . "/funcoes/reduzir.php";
+require_once "" . $addr . "/funcoes/reduzir.php"; 
+require_once "" . $addr . "/funcoes/imagemAgrupada.php"; 
+
 
 
 

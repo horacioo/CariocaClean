@@ -50,6 +50,9 @@
             font-family: "open3";
             font-weight: normal;
         }
+        .linkIcon {
+            all: unset;
+        }
 
         ul {
             position: absolute;
@@ -73,7 +76,7 @@
                     width: auto;
                     //border: 1px solid rgb(0, 117, 143);
                     transform: scale(1.01);
-                    &:hover{
+                    &:hover {
                         animation: hoverElement 300ms forwards;
                     }
                 }
@@ -134,6 +137,3 @@
         }
     }
 }
-
-
-

@@ -1,7 +1,7 @@
 <section id="redesSociais" itemscope itemtype="https://schema.org/Organization">
   <ul>
     <li>
-      <a href="tel:+5513999999999" itemprop="contactPoint" title="Ligar para nossa equipe">
+      <a href="tel:+17605259117" itemprop="contactPoint" title="Ligar para nossa equipe">
         <img src="<?php echo tema ?>/partes/redesSociais/imagens/tel.svg"
           width="40" height="40"
           alt="Telefone de contato">
@@ -17,7 +17,7 @@
     </li>
 
     <li>
-      <a href="https://www.facebook.com/sua-pagina" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso Facebook">
+      <a href="https://www.facebook.com/profile.php?id=100084715254968" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso Facebook">
         <img src="<?php echo tema ?>/partes/redesSociais/imagens/facebook.svg"
           width="40" height="40"
           alt="Facebook">
@@ -25,7 +25,7 @@
     </li>
 
     <li>
-      <a href="https://www.instagram.com/seu-perfil" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso Instagram">
+      <a href="https://www.instagram.com/cariocacleancalifornia/" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso Instagram">
         <img src="<?php echo tema ?>/partes/redesSociais/imagens/instagram.svg"
           width="40" height="40"
           alt="Instagram">

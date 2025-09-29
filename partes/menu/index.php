@@ -1,7 +1,7 @@
 <nav id="menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
   <ul id="MenuPrincipal">
     <li itemprop="name">
-      <a href="#" itemprop="url">Home</a>
+      <a href="https://cariocacleanrentals.com/" itemprop="url">Home</a>
     </li>
     <li itemprop="name">
       <a href="#services" itemprop="url">Services</a>

@@ -75,21 +75,7 @@
     </li>
     <!---------------------------------------------------------------------------->
 
-    <!---------------------------------------------------------------------------->
-    <li itemprop="review" itemscope itemtype="https://schema.org/Review">
-      <p itemprop="reviewBody">
-        teste1
-      </p>
-
-      <meta itemprop="author" content="Anonymous Customer">
-      <div itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
-        <meta itemprop="ratingValue" content="5">
-        <meta itemprop="bestRating" content="5">
-        <meta itemprop="worstRating" content="1">
-        <img title='rate' src="<?php echo tema ?>/partes/reviews/imagens/star.svg" alt="5-star rating">
-      </div>
-    </li>
-    <!---------------------------------------------------------------------------->
+ 
 
   </ul>
 

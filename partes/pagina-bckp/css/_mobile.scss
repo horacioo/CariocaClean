@@ -1,0 +1,312 @@
+@use "sass:math";
+@use "./../../../css/reset/reset";
+@use "./../../../css/variaveis/caminhos" as c;
+@use "./../../../css/util/breakpoints";
+@use "./../../../css/cores/cores" as cores;
+@use "./../../../css/mixins/button" as btn;
+@use "../../../css/mixins/tipografia" as t;
+@use "../../../css/util/_vw.scss";
+
+@mixin conteudoMobile() {
+    color: cores.$cor1;
+    //border: vw.vw(0.2) solid grey;
+    //position: relative;
+    //overflow: auto;
+    //height: auto;
+    padding-top: vw.vw(20);
+    padding-bottom: vw.vw(20);
+    padding-left: vw.vw(80);
+    padding-right: vw.vw(80);
+    a,
+    b,
+    strong {
+        font-family: "open2";
+    }
+    @include t.tamanhoFontes();
+    @content;
+}
+
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+@mixin pictureMobile() {
+    picture {
+        display: block;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+        border-radius: vw.vw(3);
+        img {
+            height: 100%;
+            object-fit: cover;
+            width: 100%;
+            position: absolute;
+            left: 50%;
+            top: 0%;
+            transform: translatex(-50%);
+        }
+    }
+}
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+/*********************/
+
+@include breakpoints.respond-to(mobile) {
+    body {
+        /***********************************************/
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        ///grid-template-rows: auto;
+        grid-auto-rows: auto;
+        grid-template-areas:
+            "thu  thu  thu  thu  thu  thu  thu  thu  thu  thu"
+            "lat1 lat1 main main main main main main main main"
+            "serv serv serv serv serv serv serv serv fRet fRet"
+            "pic2 pic2 comp1 comp1 comp1 comp1 comp1 comp1 fRet fRet"
+            "pic2 pic2 form  form  form  form  form  form  form  form"
+            "map  map  map  map  map  map  map  map  map  map"
+            "foot foot foot foot foot foot foot foot foot foot";
+        gap: vw.vw(4);
+        align-items: stretch;
+        justify-items: stretch;
+
+        .thumb {
+            grid-area: thu;
+            border: 1px solid red;
+        }
+
+
+         #lateral1 {
+            grid-area: lat1;
+            @include pictureMobile();
+        }
+
+        #content {
+            grid-area: main;
+            @include conteudoMobile();
+        }
+
+        #servicos {
+            grid-area: serv;
+            @include conteudoMobile();
+            border: 1px solid red;
+        }
+
+        #fotoSalaRetrato {
+            grid-area: fRet;
+            @include pictureMobile();
+        }
+
+        #pic2 {
+            grid-area: pic2;
+            @include pictureMobile();
+        }
+        #complementoCariocaClean {
+            grid-area: comp1;
+            @include conteudoMobile();
+        }
+
+        #form {
+            grid-area: form; 
+            @include conteudoMobile();
+        }
+        #map {
+            grid-area: map;
+            @include conteudoMobile(); 
+        }
+
+        footer {
+            grid-area: foot;
+
+            background-color: cores.$cor1;
+            height: 13vw;
+            width: 100vw;
+            position: relative;
+            //left: 0%;
+            //transform: translateX(-50%);
+        }
+    }
+}
+
+/*************
+
+
+        #servicos {
+            grid-area: serv;
+            height: vw.vw(275.06);
+            @include conteudoMobile();
+            border: 1px solid red;
+        }
+
+        #fotoSalaRetrato {
+            grid-area: fRet;
+            @include pictureMobile();
+        }
+
+        #pic2 {
+            grid-area: pic2;
+            @include pictureMobile();
+        }
+        #complementoCariocaClean {
+            grid-area: comp1;
+            height: vw.vw(275.06);
+            @include conteudoMobile();  
+        }
+
+        #form {
+            grid-area: form;
+            @include conteudoMobile();
+            height: vw.vw(275.06);
+            background-color: #dbe1e6;
+            color: cores.$cor1;
+            color: cores.$cor1;
+            width: vw.vw(783.12);
+            #form {
+                position: relative;
+                top: vw.vw(22.08);
+                left: vw.vw(446.15);
+                width: vw.vw(260);
+                height: vw.vw(230.9);
+                background-color: white;
+                box-shadow: vw.vw(6.33) vw.vw(6.33) rgba(0, 0, 0, 0.288);
+                border-radius: vw.vw(5.8);
+                overflow: hidden;
+                form {
+                    min-height: 100%;
+                    all: unset;
+                    display: flex;
+                    flex-direction: column;
+                    padding: 0;
+                    position: absolute;
+                    top: vw.vw(49.64);
+                    left: vw.vw(21.09);
+                    width: vw.vw(220);
+                    p {
+                        text-transform: capitalize;
+                        all: unset;
+                        margin-bottom: vw.vw(10.55);
+                        .wpcf7-submit {
+                            border: 1px solid cores.$cor1;
+                            background-color: cores.$cor1;
+                            color: white;
+                            padding-left: vw.vw(14.39);
+                            padding-right: vw.vw(14.39);
+                            padding-top: vw.vw(6.93);
+                            padding-bottom: vw.vw(6.93);
+                            border-radius: vw.vw(18.65);
+                            font-size: vw.vw(8.96);
+                        }
+
+                        label {
+                            gap: 0.5rem;
+                            display: flex;
+                            align-items: center;
+                            span {
+                                flex: 1;
+                                min-width: 0;
+                                width: auto;
+                                display: block;
+                                input {
+                                    flex: 1;
+                                    width: auto;
+                                    width: 100%;
+                                    border-radius: vw.vw(3.16);
+                                    border: vw.vw(0.53) solid cores.$cor1;
+                                    height: vw.vw(27.94);
+                                }
+                            }
+                            br {
+                                display: none;
+                            }
+                        }
+                    }
+                }
+            }
+            h2 {
+                position: absolute;
+                font-family: "open2";
+                text-transform: uppercase;
+                font-size: vw.vw(14.77);
+                line-height: 159%;
+                width: vw.vw(414.51);
+                top: vw.vw(83.89);
+            }
+            p {
+                position: absolute;
+                top: vw.vw(135.17);
+                font-size: vw.vw(8.99);
+                line-height: 159%;
+                width: vw.vw(414.51);
+            }
+        }
+        #map {
+            grid-area: map;
+            @include conteudoMobile();
+            height: vw.vw(229.22);
+            background-color: rgb(207, 207, 207);
+            overflow: hidden;
+            position: relative;
+
+            #AddresMap {
+                position: relative;
+                top: 0;
+                left: 0;
+                display: block;
+                width: vw.vw(598.34);
+                height: vw.vw(229.22);
+                iframe {
+                    position: relative;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                }
+            }
+            #text {
+                position: relative;
+                left: vw.vw(597.89);
+                width: vw.vw(391.89);
+                height: vw.vw(229.22);
+                background-color: white;
+                top: 0;
+                h3 {
+                    position: relative;
+                    //top: vw.vw(62.33);
+                    //left: vw.vw(52.82);
+                    //font-size: vw.vw(22.67);
+                     @include conteudoMobile();
+                    font-family: "open2";
+                    text-shadow: vw.vw(2.64) vw.vw(2.64) hsla(0, 0%, 64%, 0.5);
+                }
+                #addrHq {
+                    position: relative;
+                    top: vw.vw(114.01);
+                    left: vw.vw(47.99);
+                }
+                #phone {
+                    position: relative;
+                    top: vw.vw(135.66);
+                    left: vw.vw(47.99);
+                }
+            }
+        }
+
+        footer {
+            grid-area: foot;
+         
+            background-color: cores.$cor1;
+            height: 13vw;
+            width: 100vw;
+            position: relative;
+            //left: 0%;
+            //transform: translateX(-50%);
+        }
+    
+
+************/
