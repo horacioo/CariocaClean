@@ -1,8 +1,8 @@
 <?php
 require_once('reduzir.php');
 
-//$resolucoesDeTela = [2560, 1920, 1366, 1536, 1440, 1280, 390, 360, 412, 375, 414, 768, 820, 800];
-$resolucoesDeTela = [1920, 1366, 1280, 390, 360, 412, 375, 414, 768, 800];
+$resolucoesDeTela = [2560, 1920, 1366, 1536, 1440, 1280, 390, 360, 412, 375, 414, 768, 820, 800];
+//$resolucoesDeTela = [1920, 1366, 1280, 390, 360, 412, 375, 414, 768, 800];
 
 
 sort($resolucoesDeTela);
@@ -66,7 +66,7 @@ function ImgP1($id_imagem, $largura, $altura, $qualidade = 50, $larguraBase = 19
     }
 
     // gera imagens
-    $imagens = reduzirImagem($image_path, $tamanhos, 'avif');
+    $imagens = reduzirImagem($image_path, $tamanhos, 'jpg');
 
     if (empty($imagens['urls'])) {
         return '';

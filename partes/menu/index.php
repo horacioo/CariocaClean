@@ -4,13 +4,13 @@
       <a href="https://cariocacleanrentals.com/" itemprop="url">Home</a>
     </li>
     <li itemprop="name">
-      <a href="#services" itemprop="url">Services</a>
+      <a href="<?php echo home_url();?>/#services" itemprop="url">Services</a>
     </li>
     <li itemprop="name">
       <a href="#" itemprop="url">About</a>
     </li>
     <li itemprop="name">
-      <a href="#reviews" itemprop="url">Testimonials</a>
+      <a href="<?php echo home_url();?>/#reviews" itemprop="url">Testimonials</a>
     </li>
     <li itemprop="name">
       <a href="#" itemprop="url">Contact</a>
