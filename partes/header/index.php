@@ -14,14 +14,15 @@
   <h2 itemprop="description">
     <span id="tit1">Luxury Cleaning &amp; Property Management</span>
     <span id="tit2"> on the California Coast</span>
+    <span id="tit3">A Luxury You Can Afford</span>
   </h2>
 
 
 
 
-  <div id="button">
+  <!--<div id="button">
     <a href="#contato" itemprop="url">Send</a>
     <a href="#contato" itemprop="url">Connect Us</a>
-  </div>
+  </div>-->
 
 </header>

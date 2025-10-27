@@ -9,7 +9,7 @@
     </li>
 
     <li>
-      <a href="https://www.linkedin.com/seu-perfil" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso LinkedIn">
+      <a href="https://www.linkedin.com/company/carioca-clean/" target="_blank" rel="noopener" itemprop="sameAs" title="Nosso LinkedIn">
         <img src="<?php echo tema ?>/partes/redesSociais/imagens/linkedin.svg"
           width="40" height="40"
           alt="LinkedIn">

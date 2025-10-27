@@ -29,7 +29,7 @@
     <li itemprop="review" itemscope itemtype="https://schema.org/Review">
       <p itemprop="reviewBody">
 
-        Amazin cleaners.would 100% work with then agains
+        Amazing team I would 100% work with them again!!
       </p>
 
       <meta itemprop="author" content="Anonymous Customer">
@@ -46,7 +46,8 @@
     <li itemprop="review" itemscope itemtype="https://schema.org/Review">
       <p itemprop="reviewBody">
 
-        Incredible team! If ou´re looking to hire a professionalteam in San Diego, Rosa end her crew are the best
+        <!--Incredible team! If ou´re looking to hire a professionalteam in San Diego, Rosa end her crew are the best-->
+        Incredible team!  If you're looking to hire a professional team in the San Diego area, Rosa and her crew are the best!
       </p>
 
       <meta itemprop="author" content="Anonymous Customer">
@@ -62,7 +63,10 @@
     <!---------------------------------------------------------------------------->
     <li itemprop="review" itemscope itemtype="https://schema.org/Review">
       <p itemprop="reviewBody">
+        <!--
         Rosa and team are fantastic partner for our airbnd. They understanding the busssiness inside and out.We already received a few stellar guest reviews that specifically call ouut how cleand our home was. thank you!
+-->
+        Rosa, and team, are fantastic partners. Their understanding of the short term rental business inside and out helped us become super hosts. We already received several stellar reviews that specifically mention how clean our home is. Thank you Rosa and team!
       </p>
 
       <meta itemprop="author" content="Anonymous Customer">

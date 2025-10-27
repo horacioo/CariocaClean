@@ -54,10 +54,9 @@
             left: vw.vw(201.48);
             top: vw.vw(222.03);
             text-align: center;
-
             background-color: cores.$cor1;
             width: vw.vw(597.04);
-            height: vw.vw(85.91);
+                    height: 10.591vw;
             display: block;
             border-radius: vw.vw(8.34);
             color: white;
@@ -68,7 +67,7 @@
                 position: absolute;
                 left: vw.vw(52.52);
                 top: vw.vw(15.63);
-                font-size: vw.vw(25.01);
+                font-size: vw.vw(20.01);
                 font-family: "open1";
                 font-weight: normal;
                 line-height: 100%;
@@ -80,7 +79,19 @@
                 position: absolute;
                 left: vw.vw(158.54);
                 top: vw.vw(44.28);
-                font-size: vw.vw(25.53);
+                font-size: vw.vw(20.53);
+                width: vw.vw(278);
+                font-family: "open1";
+                font-weight: normal;
+                height: vw.vw(26);
+                text-align: center;
+                line-height: 100%;
+            }
+            #tit3 {
+                position: absolute;
+                left: vw.vw(158.54);
+                top: 7.5vw;
+                font-size: vw.vw(16.53);
                 width: vw.vw(278);
                 font-family: "open1";
                 font-weight: normal;
